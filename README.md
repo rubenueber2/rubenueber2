@@ -104,7 +104,7 @@ I care about **measurable impact**: shorter regression cycles, fewer production 
 ## 🎓 Education
 
 - **Associate degree (Tecnólogo), Systems Analysis and Development**: Wyden · 2021 – 2024
-- **Bachelor degree Sistem of Information**: Wyden · 2023 - 2026
+- **Bachelor's degree Sistem of Information**: Wyden · 2023 - 2026
 
 <!-- Add certifications here, e.g. ISTQB® CTFL, when you have them. -->
 
